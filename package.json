@@ -1,0 +1,10 @@
+
+{
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"cd backend && .venv\\\\Scripts\\\\python.exe -m uvicorn main:app --host 127.0.0.1 --port 8001\" \"cd frontend && npm run dev\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

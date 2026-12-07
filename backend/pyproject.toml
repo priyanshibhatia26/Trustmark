@@ -1,0 +1,14 @@
+[project]
+name = "trustmark-backend"
+version = "1.0.0"
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi==0.115.12",
+  "uvicorn==0.34.2",
+  "python-multipart==0.0.20",
+  "numpy==2.2.4",
+  "opencv-python-headless==4.11.0.86",
+]
+
+[tool.vercel]
+entrypoint = "main:app"
